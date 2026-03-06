@@ -1,0 +1,34 @@
+# ==========================================
+# 🛑 SECURITY & CREDENTIALS (SANGAT PENTING)
+# ==========================================
+.env
+*.pem
+*.key
+
+# ==========================================
+# 🐍 PYTHON & VIRTUAL ENVIRONMENTS
+# ==========================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# 📝 LOGS & DATABASES
+# ==========================================
+*.log
+*.sqlite3
+*.db
+# (Opsional jika nanti bot menyimpan data riwayat ke CSV)
+*.csv 
+
+# ==========================================
+# 💻 IDE & OS SYSTEM FILES
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
