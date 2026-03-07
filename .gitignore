@@ -2,33 +2,74 @@
 # 🛑 SECURITY & CREDENTIALS (SANGAT PENTING)
 # ==========================================
 .env
+.env.*
+!.env.example
 *.pem
 *.key
+*secret*
 
 # ==========================================
 # 🐍 PYTHON & VIRTUAL ENVIRONMENTS
 # ==========================================
+# Environments
 venv/
 .venv/
 env/
+ENV/
+
+# Compiled object files (Sampah Cache Python)
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
 
 # ==========================================
-# 📝 LOGS & DATABASES
+# 📊 TRADING DATA, LOGS & DATABASES
 # ==========================================
+# Jangan pernah push data historis backtest atau log bot ke GitHub
 *.log
+logs/
+*.csv
+*.tsv
+*.dat
+*.pkl
+*.h5
+*.parquet
+
+# SQLite databases (jika dipakai untuk testing)
+*.sqlite
 *.sqlite3
 *.db
-# (Opsional jika nanti bot menyimpan data riwayat ke CSV)
-*.csv 
+
+# ==========================================
+# 🧪 TESTING & COVERAGE
+# ==========================================
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
 
 # ==========================================
 # 💻 IDE & OS SYSTEM FILES
 # ==========================================
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# macOS / Windows
 .DS_Store
+.AppleDouble
+.LSOverride
 Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/  
